@@ -1,0 +1,10 @@
+/* V1.1 shared-element handoff. The moving image is identical to the hero poster at landing. */
+.intro-v11 .intro-morph-poster{position:fixed;z-index:2;left:0;top:0;object-fit:contain;transform-origin:0 0;opacity:0;pointer-events:none;will-change:transform,opacity;filter:drop-shadow(0 12px 13px #0003)}
+.intro-v11 .intro-tip{z-index:3}
+.intro-ready .guara-poster:not(.is-hidden){animation:none!important;transition:none!important}
+.intro-in-progress .guara-poster,.intro-in-progress .guara-live{opacity:0!important;transition:none!important}
+.guara-hero-v05 .guara-poster.is-hidden{opacity:0;transition:opacity .25s linear .11s}
+.guara-hero-v05 .guara-live.is-ready{opacity:1;transition:opacity .22s ease-out}
+@media(prefers-reduced-motion:reduce){.intro-v11{display:none!important}.guara-hero-v05 .guara-poster{opacity:1!important;animation:none!important}}
+
+:root[data-intro-landed=true] .intro-in-progress .guara-poster{opacity:1!important;transition:none!important;animation:none!important}
