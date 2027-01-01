@@ -15,10 +15,10 @@ export default function BriefDelivery({summary,email,whatsapp,payload}:Props){
  const copy=async()=>{try{await navigator.clipboard.writeText(summary);setCopyState('copied')}catch{if(text.current){text.current.focus();text.current.select();setCopyState('manual')}}};
  const share=async()=>{try{await navigator.share({title:'Briefing para Miguel Melo',text:summary});setShareNote('Compartilhamento aberto. Confirme o envio no aplicativo escolhido.')}catch(e){if((e as Error).name!=='AbortError')setShareNote('Não foi possível compartilhar. Você pode copiar o briefing.')}};
  const canShare=typeof navigator.share==='function';
- return <div ref={result} tabIndex={-1} className="brief-result brief-delivery" aria-label="Briefing pronto para revisar">
+ return <div ref={result} tabIndex={-1} className="brief-result brief-delivery" role="group" aria-label="Briefing pronto para revisar">
   <div className="brief-delivery-heading"><span className="delivery-check"><CheckCircle2 size={17}/></span><div><b>Seu briefing está pronto.</b><p>Revise a mensagem e escolha como deseja conversar.</p></div></div>
   <label>Prévia da mensagem<textarea ref={text} id="brief-result" readOnly value={summary} rows={4}/></label>
-  {directBriefEnabled&&<ProtectedBriefSend payload={payload}/>}<div className="brief-options" aria-label="Escolher canal">
+  {directBriefEnabled&&<ProtectedBriefSend payload={payload}/>}<div className="brief-options" role="group" aria-label="Escolher canal">
    {phone&&<a className={directBriefEnabled?"btn secondary brief-whatsapp":"btn primary brief-whatsapp"} aria-label="Abrir WhatsApp" href={whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle size={18}/><span>Continuar no WhatsApp<small>{isDesktop?'Conversa direta no WhatsApp Web':'Abra a conversa no aplicativo'}</small></span><ArrowUpRight size={17}/></a>}
    <button type="button" className="btn secondary brief-email-button" aria-expanded={emailExpanded} aria-controls="brief-email-choices" onClick={()=>setEmailExpanded(v=>!v)}><Mail size={18}/><span>Continuar por e-mail<small>Escolha seu serviço</small></span><ChevronDown size={17} className={emailExpanded?'expanded':''}/></button>
   </div>

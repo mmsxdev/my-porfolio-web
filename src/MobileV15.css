@@ -32,3 +32,8 @@
 @media(max-width:1023px) and (prefers-reduced-motion:reduce){
  .site-header .nav,.menu-glyph i{transition:none!important}
 }
+
+/* WCAG: preserve the Guará hue with sufficient luminance and explicit focus. */
+:root[data-theme=dark] .nav a.current>span:first-child{color:#f18c60}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(forced-colors:active){:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid Highlight}.nav a.current{outline:1px solid Highlight}.brand-swatches{forced-color-adjust:none}}
