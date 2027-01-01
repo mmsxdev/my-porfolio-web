@@ -4,9 +4,18 @@ export type IconStyle='volume'|'line';
 export const IconStyleContext=createContext<IconStyle>('volume');
 const glyphs={code:Code2,palette:Palette,book:BookOpen,graduation:GraduationCap,flask:FlaskConical,layers:Layers3,spark:Sparkles,network:Network,boxes:Boxes,monitor:Monitor,scan:ScanLine,pin:MapPin,mail:Mail,message:MessageCircle,instagram:Instagram,github:Github,linkedin:Linkedin,globe:Globe,check:CheckCircle2};
 type Name=keyof typeof glyphs;
-export function VisualIcon({name,size=24}:{name:Name;size?:number}){
+const rendered:Partial<Record<Name,string>>={
+ code:'computer',monitor:'computer',palette:'color-palette',book:'notebook',graduation:'medal',
+ flask:'lab',layers:'copy',spark:'star',network:'link',boxes:'cube',scan:'zoom',
+ pin:'map-pin',mail:'mail',message:'chat-bubble',check:'tick',globe:'fluent-globe'
+};
+const ribbonAssets:Partial<Record<Name,string>>={code:'fluent-laptop',graduation:'fluent-graduation_cap',flask:'fluent-microscope',layers:'color-palette',spark:'fluent-brain'};
+export function VisualIcon({name,size=24,variant}:{name:Name;size?:number;variant?:'ribbon'}){
  const mode=useContext(IconStyleContext),id=useId().replace(/:/g,'');
  const Line=glyphs[name];if(mode==='line')return <Line width={size} height={size} aria-hidden="true"/>;
+ const asset=(variant==='ribbon'?ribbonAssets[name]:undefined)??rendered[name];
+ // The brand glyphs remain vectors to preserve recognition at small sizes.
+ if(asset)return <img className="volume-icon volume-render" data-volume-icon={name} src={'/icons/guara-v14/'+asset+'.webp'} width={size} height={size} alt="" aria-hidden="true" draggable={false} decoding="async"/>;
  const metal='url(#'+id+'-metal)',light='url(#'+id+'-light)',deep='url(#'+id+'-deep)',screen='url(#'+id+'-screen)';
  const ink='#46271e',highlight='#ffe2bf',side='#9a4a28';
  const shape=(()=>{

@@ -11,3 +11,12 @@
 :root[data-theme=light] .deadline-fields input[type=date]{color-scheme:light}
 @media(max-width:1100px) and (min-width:801px){.site-header{gap:14px;padding-inline:24px}.header-actions{gap:7px}.icon-style-button{width:36px;height:36px}}
 @media(max-width:365px){.site-header{padding-inline:12px;gap:8px}.header-actions{gap:5px}.header-actions .icon-btn{width:34px;height:34px}.brand{font-size:15px}.brand small{font-size:8px}.deadline-fields{flex-wrap:wrap}.deadline-fields label{min-width:130px}}
+
+/* V1.4: real alpha-transparent 3D renders with high-DPI source. */
+.volume-render{object-fit:contain;filter:drop-shadow(0 1px 1px rgba(64,27,9,.22));image-rendering:auto;display:inline-block}
+.service-symbol .volume-render{width:48px;height:48px;filter:drop-shadow(0 3px 3px #6f361b33)}
+.research-diagram .volume-render{filter:drop-shadow(0 3px 4px #36190f40)}
+:root[data-theme=light] .volume-render{filter:drop-shadow(0 1px 1px rgba(64,27,9,.2))}
+:root[data-theme=light] .service-symbol .volume-render{filter:drop-shadow(0 3px 3px #6f361b30)}
+
+.ribbon .volume-render{width:24px;height:24px;filter:drop-shadow(0 1px 1px #44261935)}
