@@ -11,6 +11,7 @@ import './style.css'
 import './Origin.css'
 import './RefinementV06.css';
 createRoot(document.getElementById('root')!).render(<App/>);
+requestAnimationFrame(()=>delete document.documentElement.dataset.starting);
 import './ChaptersV09.css';
 import './PolishV10.css';
 import './ContinuityV11.css';
@@ -20,3 +21,5 @@ import './VolumeV12.css';
 import './CtasV13.css';
 
 import './LightGuaraV13.css';
+
+import './MobileV15.css';

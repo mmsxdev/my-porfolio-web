@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://msxdev.vercel.app/sitemap.xml

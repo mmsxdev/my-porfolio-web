@@ -25,8 +25,8 @@ export default function LogoIntro({theme,onEnd}:{theme:'light'|'dark';onEnd:()=>
   };
   const place=(b:Box)=>{pic.style.transform='translate3d('+b.x+'px,'+b.y+'px,0) scale('+(b.size/start.size)+')'};
   place(start);
-  const tick=(now:number)=>{
-   const dt=prev?Math.min(50,now-prev):16;prev=now;elapsed+=dt;let t=elapsed/1000;
+  const rate=matchMedia('(pointer: coarse)').matches?1.25:1.10; const tick=(now:number)=>{
+   const dt=prev?Math.min(250,now-prev)*rate:16;prev=now;elapsed+=dt;let t=elapsed/1000;
    const loaded=pic.complete&&pic.naturalWidth>0;
    // Keep the drawn mark visible if the poster takes slightly longer to decode.
    if(t>.93&&!loaded&&!pic.complete&&held<850){elapsed-=dt;held+=dt;t=.93}
@@ -61,5 +61,3 @@ export default function LogoIntro({theme,onEnd}:{theme:'light'|'dark';onEnd:()=>
  },[onEnd]);
  return <div ref={root} className="intro intro-v06 intro-v11" data-intro-theme={theme} aria-hidden="true"><div className="intro-backdrop" ref={backdrop}/><div className="intro-lockup"><svg ref={mark} viewBox="0 0 320 360" className="intro-guara"><g transform={guara.transform} fillRule="evenodd"><path className="intro-guara-fill" fill="#E67346" d={guara.d}/><path className="intro-guara-trace" d={guara.d}/></g></svg><div className="intro-wordmark" ref={name}><strong>Miguel Melo</strong><span>TECNOLOGIA · CRIAÇÃO</span></div></div><img ref={poster} className="intro-morph-poster" src={'/brand/v05/guara-poster-'+theme+'-v11.webp'} fetchPriority="high" alt="" draggable={false}/><div ref={tip} className="intro-tip"/></div>
 }
-
-
