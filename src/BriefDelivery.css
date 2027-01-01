@@ -1,0 +1,37 @@
+/* Contact handoff. All data remains in-browser until the visitor chooses a channel. */
+.brief-delivery{scroll-margin-top:100px}
+.brief-delivery:focus{outline:0}
+.brief-delivery-heading{display:flex;align-items:center;gap:11px}
+.brief-delivery-heading b{font:700 18px/1.2 var(--heading);color:var(--ink)}
+.brief-delivery-heading p{font-size:12px;color:var(--muted);line-height:1.45;margin-top:3px}
+.delivery-check{width:33px;height:33px;display:grid;place-items:center;color:var(--accent);border:1px solid var(--lineStrong);background:var(--surface2);border-radius:9px;flex-shrink:0}
+.brief-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;min-width:0}
+.brief-options .btn{min-height:57px;display:flex;align-items:center;justify-content:flex-start;gap:9px;white-space:normal;text-align:left;min-width:0;padding:11px!important}
+.brief-options .btn span{flex:1;min-width:0;font-weight:700;font-size:13px;line-height:1.25}
+.brief-options .btn small{display:block;font-size:10px;line-height:1.25;font-weight:400;margin-top:4px;opacity:.86}
+.brief-options .btn svg{flex-shrink:0}
+.brief-email-button .expanded{transform:rotate(180deg)}
+.brief-email-button svg:last-child{transition:transform .2s}
+.brief-email-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.brief-email-choices .btn{font-size:12px;min-width:0;white-space:normal;display:flex;justify-content:space-between;align-items:center;padding:8px!important;gap:5px}
+.brief-utility{display:flex;flex-wrap:wrap;gap:7px}
+.brief-utility .btn{font-size:12px;min-height:37px;padding:7px 12px;display:flex;align-items:center;gap:7px}
+.brief-delivery>small{color:var(--muted);font-size:12px}
+@media(max-width:500px){.brief-options{grid-template-columns:1fr}.brief-email-choices{grid-template-columns:1fr}.brief-options .btn{min-height:51px}}
+@media(prefers-reduced-motion:reduce){.brief-email-button svg:last-child{transition:none}}
+.brief-grid:has(.brief-delivery) .brief-info{align-self:start}
+@media(min-width:850px){.brief-grid:has(.brief-delivery) .brief-info{position:sticky;top:101px}}
+.brief-direct-send{display:grid;gap:8px}
+.brief-direct-send .brief-honeypot{display:none!important}
+.brief-direct-send .brief-send-button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:11px;min-height:58px}
+.brief-send-button span{flex:1;font-weight:700;line-height:1.2}
+.brief-send-button small{display:block;font-size:10px;font-weight:400;line-height:1.35;opacity:.86;margin-top:5px}
+.brief-captcha-slot{min-width:0;max-width:100%;overflow:hidden}
+.brief-direct-privacy{font-size:11px;color:var(--muted);line-height:1.45}
+.brief-send-confirmed{display:flex;gap:11px;align-items:center;border:1px solid var(--lineStrong);background:var(--surface2);padding:13px;border-radius:9px;color:var(--ink)}
+.brief-send-confirmed svg{color:var(--accent);flex-shrink:0}
+.brief-send-confirmed small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.brief-send-error{font-size:12px;border:1px solid var(--lineStrong);padding:9px;border-radius:7px;color:var(--ink);display:flex;gap:8px;align-items:flex-start}
+.brief-send-error svg{flex-shrink:0;color:var(--accent)}
+
+.brief-hosted-note{display:grid;gap:6px}.brief-hosted-note .btn{justify-self:start;font-size:12px;min-height:35px;padding:7px 10px}

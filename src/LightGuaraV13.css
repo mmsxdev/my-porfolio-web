@@ -1,0 +1,63 @@
+/* Guará claro: marfim + eucalipto. Scoped exclusively to the light theme. */
+:root[data-theme=light]{
+ --bg:#f6f1e8;--surface:#fffaf1;--surface2:#e2e9df;
+ --ink:#202d29;--muted:#4e6158;--line:#36594a29;--lineStrong:#36594a4d;
+ --accent:#aa4323;--accent-ink:#fffbf2;--olive:#416b5d;--tost:#4d6c60;
+ --header:rgba(246,241,232,.94);--shadow:#314f421b;--complement:#376353;
+}
+:root[data-theme=light] body{background:var(--bg)}
+:root[data-theme=light] .nav{background:linear-gradient(115deg,#ecede1,#f8f2e9)}
+:root[data-theme=light] .nav a.current{background:#eadfce;color:var(--accent)}
+:root[data-theme=light] .chapter-home .hero-bg{
+ background:radial-gradient(ellipse at 88% 9%,#7a9a853b 0%,#a2b5a136 29%,transparent 60%),
+ radial-gradient(ellipse at 85% -24%,#cf794c43 0%,#dda57d26 28%,transparent 58%),
+ radial-gradient(ellipse at 12% 88%,#c7cdb71f,transparent 55%);
+}
+:root[data-theme=light] .guara-hero-v05{
+ background:radial-gradient(ellipse at 53% 45%,#f6e3c67a,transparent 58%),linear-gradient(140deg,#ecf1e7 0%,#e2e9db 48%,#ccdacc 100%);
+ border-color:#78978273;box-shadow:0 18px 60px #375b4a24,inset 0 1px 0 #ffffffc2;
+}
+:root[data-theme=light] .guara-hero-v05::after{background:linear-gradient(135deg,#ffffff42,transparent 42%,#68897619)}
+:root[data-theme=light] .guara-studio-grid{opacity:.62}
+:root[data-theme=light] .guara-aura{background:radial-gradient(ellipse at center,#ecb58754,transparent 63%)}
+:root[data-theme=light] .guara-floor{background:#3e5e4d56}
+:root[data-theme=light] .guara-headline span:last-child,:root[data-theme=light] .guara-footnote{color:#375a4a}
+:root[data-theme=light] .hero-kicker{color:var(--complement)}
+:root[data-theme=light] .ribbon{background:#edf0e5;border-color:#879e8b42}
+:root[data-theme=light] .ribbon .logoloop span{color:#456253}
+:root[data-theme=light] .service-card.spotlight-card{background:linear-gradient(145deg,#fffbf4,#eef1e6);border-color:#879d8a53;box-shadow:0 11px 27px #2f57410b}
+:root[data-theme=light] .service-design.spotlight-card{background:linear-gradient(145deg,#fffbf4,#f0e6d7)}
+:root[data-theme=light] .service-education.spotlight-card{background:linear-gradient(145deg,#f4f5eb,#dce8d8)}
+:root[data-theme=light] .service-education .service-motif{background:radial-gradient(circle at 75% 25%,#59896b4f,transparent 77%);opacity:.52}
+:root[data-theme=light] .project-card.spotlight-card{border-color:#879d8a53;box-shadow:0 8px 23px #2f57410b;background:linear-gradient(143deg,#fffaf3,#f1f3e9)}
+:root[data-theme=light] .project-kind,:root[data-theme=light] .case-evidence{color:#416451}
+:root[data-theme=light] .tags span{background:#e8ede1;color:#365747;border-color:#73917d51}
+:root[data-theme=light] .story-quote{background:radial-gradient(ellipse at 18% 93%,#d5ac7b2e,transparent 60%),linear-gradient(143deg,#f6f0e3,#dce7d7);border-color:#7c968053}
+:root[data-theme=light] .journey-card{background:linear-gradient(145deg,#fffbf3,#e7eee3);border-color:#879d8a4d}
+:root[data-theme=light] .journey-node{border-color:#8ea692;background:#edf1e5}
+:root[data-theme=light] .research-card-v06{background:linear-gradient(145deg,#fffbf4,#e8eee2);border-color:#81978354}
+:root[data-theme=light] .research-ai .research-visual{background:radial-gradient(ellipse at 50% 57%,#729a845e,transparent 68%),#35584a}
+:root[data-theme=light] .research-paper .research-visual{background:radial-gradient(ellipse at 50% 57%,#d4b99b40,transparent 68%),#79563f}
+:root[data-theme=light] .research-build .research-visual{background:radial-gradient(ellipse at 50% 57%,#829c775c,transparent 68%),#3c5345}
+:root[data-theme=light] .brief-info{background:linear-gradient(145deg,#f3f5e9,#dfeadb);border-color:#829b855c}
+:root[data-theme=light] .brief-form{background:linear-gradient(145deg,#fffaf0,#f5f4e9);border-color:#829b855c}
+:root[data-theme=light] .brief-form input,:root[data-theme=light] .brief-form textarea,:root[data-theme=light] .brief-form select{background:#fffaf4;border-color:#7c938063}
+:root[data-theme=light] .brief-form input:focus,:root[data-theme=light] .brief-form textarea:focus,:root[data-theme=light] .brief-form select:focus{border-color:var(--accent)}
+:root[data-theme=light] .footer-v06{background:linear-gradient(135deg,#d9e5d6,#f1eee2);border-color:#78978260}
+:root[data-theme=light] .intro[data-intro-theme=light] .intro-backdrop{background:radial-gradient(ellipse at center,#fffdf6,#e2e9df 75%)}
+@media(max-width:849px),(pointer:coarse){:root[data-theme=light] .chapter-home .hero-bg{background:radial-gradient(ellipse at 85% 12%,#a2b5a149,transparent 60%),radial-gradient(ellipse at 85% -14%,#d78b593a,transparent 58%)}}
+
+:root[data-theme=light] .service-education .eyebrow,:root[data-theme=light] .service-education .service-link,:root[data-theme=light] .brief-info .eyebrow{color:var(--complement)}
+
+/* Deep Cerrado surfaces anchor the light palette; warm CTA remains the focal point. */
+:root[data-theme=light] .chapter-home .hero-bg{background:radial-gradient(ellipse at 86% 8%,#91ab8752 0%,#91ab873a 32%,transparent 61%),radial-gradient(ellipse at 93% -23%,#d285594a 0%,#dda57d24 31%,transparent 60%),radial-gradient(ellipse at 7% 90%,#b6c7aa24,transparent 55%)}
+:root[data-theme=light] .brief-info{background:linear-gradient(150deg,#375c4c,#25463a 78%);border-color:#385b4b;color:#fff7e9;--ink:#fff7e9;--muted:#d8e3d7;--line:#e1ebdc30;--lineStrong:#e1ebdc52;--accent:#ffb386;--accent-ink:#193328;--complement:#ffbb91;box-shadow:0 15px 28px #34594824}
+:root[data-theme=light] .brief-info .eyebrow{color:#ffb98c}
+:root[data-theme=light] .brief-info .channel-list a:hover{color:#ffbf94}
+:root[data-theme=light] .footer-v06{background:#244639;border-color:#3a6050;color:#fff7e9;--bg:#244639;--surface:#2b4c3f;--surface2:#203b31;--ink:#fff7e9;--muted:#d6e1d3;--line:#e1ebdc25;--lineStrong:#e1ebdc50;--accent:#ee9867;--accent-ink:#1d3329;--tost:#e6c4a4;--shadow:#122c2440}
+:root[data-theme=light] .footer-v06 .footer-identity img{filter:drop-shadow(0 5px 8px #102c2360)}
+:root[data-theme=light] .footer-v06 .footer-nav-col a:hover{color:#ffbb91}
+:root[data-theme=light] .footer-v06 .footer-action .btn.primary{background:#ee9867;color:#1d3329;border-color:#ee9867}
+:root[data-theme=light] .footer-v06 .footer-action .cta-arrow{background:#1d3329;color:#ee9867}
+:root[data-theme=light] .footer-v06 .footer-up{color:#fff7e9;border-color:#e1ebdc50}
+@media(max-width:849px),(pointer:coarse){:root[data-theme=light] .chapter-home .hero-bg{background:radial-gradient(ellipse at 85% 12%,#8faa8254,transparent 65%),radial-gradient(ellipse at 85% -14%,#d78b593a,transparent 58%)}}
