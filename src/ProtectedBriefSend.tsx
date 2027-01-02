@@ -4,7 +4,7 @@ export type BriefPayload={name:string;contact:string;interest:string;challenge:s
 type Turnstile={render:(el:HTMLElement,options:Record<string,unknown>)=>string;remove:(id:string)=>void};
 const env=(import.meta as ImportMeta&{env:Record<string,string|undefined>}).env;
 // Formspree form IDs and Turnstile site keys are public; never include a secret key.
-const official=typeof window!=='undefined'&&window.location.hostname==='msxdev.vercel.app';
+const official=typeof window!=='undefined'&&['miguelmelotech.vercel.app','msxdev.vercel.app'].includes(window.location.hostname);
 const formId=env.VITE_FORMSPREE_ID||(official?'xwlbzdor':'');
 const siteKey=env.VITE_TURNSTILE_SITE_KEY||'';
 const endpoint=/^[a-zA-Z0-9]{6,32}$/.test(formId)?'https://formspree.io/f/'+formId:'';
