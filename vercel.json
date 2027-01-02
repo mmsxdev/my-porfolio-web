@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "msxdev.vercel.app"
+        }
+      ],
+      "destination": "https://miguelmelotech.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
